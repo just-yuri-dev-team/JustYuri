@@ -31,13 +31,13 @@ IF you are a developer that wishes to improve on the official builds of Just Yur
 # Our Community
 Just Yuri isn't possible without the support and criticisms of our community. Because of this, you can contact us and any of our community members from our various platforms.
 
-## Discord Server
+### Discord Server
 We have an official Just Yuri server found [here](https://discordapp.com/invite/RUdwW7q). You can meet new people, share your interests, support the other dokis, and even talk to some of the developers of Just Yuri all in one place. We hope to see you here!
 
-## Twitter/X
+### Twitter/X
 At this moment, we actually do not have access to our X account. Bare with us as we sort that out.
 
-## Youtube
+### Youtube
 Want to listen to the Just Yuri ost? Worship Hotdog Yuri and her video saga? You can watch all of them on our [youtube channel](https://www.youtube.com/@OfficialJustYuriDevTeam).
 
 # Frequently Asked Questions
