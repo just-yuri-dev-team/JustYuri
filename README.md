@@ -20,10 +20,10 @@ If you want more information, feel free to visit our [Discord Server](https://di
 
 ## Contributions
 ### Bug Reports
-Experiencing any bugs or crashes? Please fill out a [bug report](https://github.com/just-yuri-dev-team/JustYuri/issues/new/choose).
+Experiencing any bugs or crashes? Please fill out a [bug report](https://github.com/just-yuri-dev-team/JustYuri/issues/new?template=bug_report.md).
 
 ### Suggestions
-Do you have any ideas for features or improvements to our mod? You may throw them in our [suggestion form](https://github.com/just-yuri-dev-team/JustYuri/issues/new/choose).
+Do you have any ideas for features or improvements to our mod? You may throw them in our [feature request form](https://github.com/just-yuri-dev-team/JustYuri/issues/new?template=feature_request.md).
 
 ### Pull Requests
 IF you are a developer that wishes to improve on the official builds of Just Yuri, you may open Pull Requests for any of our branches. We will review your pull request and may apply any changes to it before approving the pull request.
